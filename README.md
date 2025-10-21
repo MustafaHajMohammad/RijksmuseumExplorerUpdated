@@ -32,3 +32,31 @@ A professional iOS museum app built with SwiftUI that showcases Dutch Golden Age
 - **Network**: URLSession with comprehensive error handling
 
 ## 📁 Project Structure
+
+├── Models/
+│ └── ArtObject.swift
+├── ViewModels/
+│ └── ArtObjectsViewModel.swift
+├── Views/
+│ ├── ContentView.swift
+│ ├── ArtObjectDetailView.swift
+│ ├── SplashScreenView.swift
+│ └── Components/
+│ ├── ArtObjectsGridView.swift
+│ ├── LoadingView.swift
+│ ├── ErrorView.swift
+│ ├── EmptyStateView.swift
+│ └── NetworkErrorView.swift
+├── Services/
+│ ├── RijksmuseumAPIService.swift
+│ ├── HapticManager.swift
+│ └── NetworkMonitor.swift
+└── Resources/
+└── Assets.xcassets
+
+
+## 🚀 Installation & Setup
+
+1. **Clone the repository**:
+```bash
+git clone https://github.com/MustafaHajMohammad/RijksmuseumExplorerUpdated.git
